@@ -27,4 +27,4 @@ Download `NOTES-0.2.2-mpc-armv7.zip` from the releases, unzip, and follow `INSTA
 `build.sh` compiles the engine for ARMv7 and links it with the mpc-vst-plugins wrapper.
 
 ## Licence
-PolyForm Noncommercial 1.0.0: free to use, not for sale. See LICENSE. The wrapper it links with belongs to its authors under its own licence.
+PolyForm Noncommercial 1.0.0. See LICENSE. The wrapper it links with belongs to its authors under its own licence.
