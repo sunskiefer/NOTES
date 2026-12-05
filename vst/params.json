@@ -1,0 +1,2819 @@
+{
+ "name": "NOTES",
+ "params": [
+  {
+   "key": "tempo",
+   "name": "TEMPO",
+   "min": 10,
+   "max": 300,
+   "default": 120,
+   "display": "int",
+   "nudge_pct": 2
+  },
+  {
+   "key": "run",
+   "name": "PLAY",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "sync",
+   "name": "TEMPO FROM",
+   "options": [
+    "TEMPO KNOB",
+    "FORCE"
+   ],
+   "default": 1
+  },
+  {
+   "key": "swing",
+   "name": "SWING",
+   "min": 50,
+   "max": 75,
+   "default": 50,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "human",
+   "name": "HUMANIZE",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "cv_on",
+   "name": "CLOCK OUT",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "cv_ch",
+   "name": "CLOCK CH",
+   "min": 1,
+   "max": 16,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "cv_ppq",
+   "name": "CLOCK PPQ",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "24"
+   ],
+   "default": 1
+  },
+  {
+   "key": "cv_div",
+   "name": "CLOCK DIVIDE",
+   "options": [
+    "1:1",
+    "1:2",
+    "1:4",
+    "1:8",
+    "1:16",
+    "1:32"
+   ],
+   "default": 0
+  },
+  {
+   "key": "view",
+   "name": "VIEW",
+   "options": [
+    "OVERVIEW",
+    "PAGE 1",
+    "PAGE 2",
+    "PAGE 3",
+    "PAGE 4",
+    "PAGE 5",
+    "PAGE 6",
+    "PAGE 7",
+    "PAGE 8",
+    "PAGE 9",
+    "PAGE 10",
+    "PAGE 11",
+    "PAGE 12",
+    "PAGE 13",
+    "PAGE 14"
+   ],
+   "default": 0
+  },
+  {
+   "key": "nav_zoom",
+   "name": "OVERVIEW",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "nav_prev",
+   "name": "PREV PAGE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "nav_next",
+   "name": "NEXT PAGE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_chords",
+   "name": "GO CHORDS",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_pad",
+   "name": "GO PAD",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_drone",
+   "name": "GO DRONE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_m1",
+   "name": "GO MOTIF 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_m1x",
+   "name": "GO M1 MORE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_m2",
+   "name": "GO MOTIF 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_m2x",
+   "name": "GO M2 MORE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_cseq",
+   "name": "GO CHORD SEQ",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_perlin",
+   "name": "GO PERLIN / LFO",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_mod",
+   "name": "GO MOD MATRIX",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_clock",
+   "name": "GO CLOCK / OUT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_set",
+   "name": "GO SETTINGS",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_pat",
+   "name": "GO PATTERNS",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "go_rhy",
+   "name": "GO RHYTHMS",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger",
+   "refresh_display": true
+  },
+  {
+   "key": "in_sec",
+   "name": "IN SECTION",
+   "options": [
+    "OVERVIEW",
+    "SECTION"
+   ],
+   "default": 0
+  },
+  {
+   "key": "key",
+   "name": "KEY",
+   "options": [
+    "C",
+    "C#",
+    "D",
+    "D#",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "A#",
+    "B"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mode",
+   "name": "MODE",
+   "options": [
+    "MAJOR",
+    "DORIAN",
+    "PHRYGIAN",
+    "LYDIAN",
+    "MIXOLYDIAN",
+    "MINOR",
+    "LOCRIAN",
+    "HUNG MINOR",
+    "HARM MINOR",
+    "PENT MINOR",
+    "WHOLE TONE",
+    "DIM 7",
+    "AUGMENTED",
+    "TRITONES"
+   ],
+   "default": 0
+  },
+  {
+   "key": "degree",
+   "name": "DEGREE",
+   "min": 1,
+   "max": 7,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "ctype",
+   "name": "CHORD TYPE",
+   "options": [
+    "TRIAD",
+    "SUS2",
+    "SUS4",
+    "6TH",
+    "7TH",
+    "9TH",
+    "ADD9",
+    "POWER",
+    "OPEN"
+   ],
+   "default": 0
+  },
+  {
+   "key": "invert",
+   "name": "ROTATOR",
+   "min": 0,
+   "max": 3,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "kbmode",
+   "name": "PADS / KEYS MODE",
+   "options": [
+    "OFF",
+    "WHITE KEYS",
+    "IN KEY",
+    "SET KEY",
+    "OCT TYPE"
+   ],
+   "default": 2
+  },
+  {
+   "key": "kbch",
+   "name": "KB CH",
+   "min": 0,
+   "max": 16,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "kbblack",
+   "name": "BLACK KEYS",
+   "options": [
+    "TYPES",
+    "SHARPS",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "kbtrans",
+   "name": "KB TRANS",
+   "min": -12,
+   "max": 12,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "padplay",
+   "name": "PADS PLAY",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  },
+  {
+   "key": "panic",
+   "name": "PANIC",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pad_on",
+   "name": "PAD",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  },
+  {
+   "key": "pad_ch",
+   "name": "PAD CH",
+   "min": 1,
+   "max": 16,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "pad_port",
+   "name": "PAD PORT",
+   "options": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5",
+    "OUT 6",
+    "ALL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "pad_oct",
+   "name": "PAD OCT",
+   "min": 1,
+   "max": 7,
+   "default": 3,
+   "display": "int"
+  },
+  {
+   "key": "pad_voices",
+   "name": "PAD VOICES",
+   "min": 1,
+   "max": 6,
+   "default": 4,
+   "display": "int"
+  },
+  {
+   "key": "pad_spread",
+   "name": "PAD SPREAD",
+   "min": 0,
+   "max": 100,
+   "default": 30,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "pad_vel",
+   "name": "PAD VEL",
+   "min": 1,
+   "max": 127,
+   "default": 80,
+   "display": "int"
+  },
+  {
+   "key": "pad_mode",
+   "name": "PAD MODE",
+   "options": [
+    "SUSTAIN",
+    "RESTRIKE"
+   ],
+   "default": 0
+  },
+  {
+   "key": "pad_restrike",
+   "name": "RESTRIKE",
+   "options": [
+    "1 BAR",
+    "2 BARS",
+    "4 BARS",
+    "2 BEATS",
+    "1 BEAT"
+   ],
+   "default": 0
+  },
+  {
+   "key": "pad_gate",
+   "name": "PAD GATE",
+   "min": 10,
+   "max": 100,
+   "default": 95,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "polychain",
+   "name": "POLY CHAIN",
+   "options": [
+    "OFF",
+    "2 CH",
+    "3 CH",
+    "4 CH"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dr_on",
+   "name": "DRONE",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  },
+  {
+   "key": "dr_ch",
+   "name": "DRONE CH",
+   "min": 1,
+   "max": 16,
+   "default": 2,
+   "display": "int"
+  },
+  {
+   "key": "dr_port",
+   "name": "DRONE PORT",
+   "options": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5",
+    "OUT 6",
+    "ALL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dr_oct",
+   "name": "DRONE OCT",
+   "min": 1,
+   "max": 6,
+   "default": 2,
+   "display": "int"
+  },
+  {
+   "key": "dr_type",
+   "name": "DRONE TYPE",
+   "options": [
+    "ROOT",
+    "ROOT+5TH",
+    "ROOT+OCT",
+    "5TH",
+    "ROOT 5 OCT"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dr_vel",
+   "name": "DRONE VEL",
+   "min": 1,
+   "max": 127,
+   "default": 70,
+   "display": "int"
+  },
+  {
+   "key": "dr_follow",
+   "name": "DRONE ROOT",
+   "options": [
+    "CHORD",
+    "KEY"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dr_retrig",
+   "name": "RETRIGGER",
+   "options": [
+    "CHANGE",
+    "BAR"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m1_on",
+   "name": "MOTIF 1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  },
+  {
+   "key": "m1_ch",
+   "name": "M1 CH",
+   "min": 1,
+   "max": 16,
+   "default": 3,
+   "display": "int"
+  },
+  {
+   "key": "m1_port",
+   "name": "M1 PORT",
+   "options": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5",
+    "OUT 6",
+    "ALL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m1_pat",
+   "name": "M1 PATTERN",
+   "min": 1,
+   "max": 40,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "m1_rhy",
+   "name": "M1 RHYTHM",
+   "min": 1,
+   "max": 40,
+   "default": 3,
+   "display": "int"
+  },
+  {
+   "key": "m1_rate",
+   "name": "M1 RATE",
+   "options": [
+    "1/1",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/8T",
+    "1/16",
+    "1/16T",
+    "1/32"
+   ],
+   "default": 5
+  },
+  {
+   "key": "m1_oct",
+   "name": "M1 OCT",
+   "min": 1,
+   "max": 7,
+   "default": 4,
+   "display": "int"
+  },
+  {
+   "key": "m1_gate",
+   "name": "M1 GATE",
+   "min": 5,
+   "max": 200,
+   "default": 60,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "m1_vel",
+   "name": "M1 VEL",
+   "min": 1,
+   "max": 127,
+   "default": 100,
+   "display": "int"
+  },
+  {
+   "key": "m1_prob",
+   "name": "M1 PROB",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "m1_mode",
+   "name": "M1 MODE",
+   "options": [
+    "RHYTHM",
+    "EUCLID"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m1_steps",
+   "name": "EUCLID STEPS",
+   "min": 1,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "m1_pulses",
+   "name": "EUCLID PULSES",
+   "min": 1,
+   "max": 32,
+   "default": 7,
+   "display": "int"
+  },
+  {
+   "key": "m1_rot",
+   "name": "EUCLID ROTATE",
+   "min": 0,
+   "max": 31,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "m1_follow",
+   "name": "M1 FOLLOW",
+   "options": [
+    "CHORD",
+    "KEY"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m1_dir",
+   "name": "M1 DIRECTION",
+   "options": [
+    "FORWARD",
+    "REVERSE",
+    "PING PONG",
+    "RANDOM"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m1_plen",
+   "name": "PATTERN LEN",
+   "min": 0,
+   "max": 16,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "m1_trans",
+   "name": "M1 TRANSPOSE",
+   "min": -12,
+   "max": 12,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "m1_mut",
+   "name": "M1 MUTATE",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "m2_on",
+   "name": "MOTIF 2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m2_ch",
+   "name": "M2 CH",
+   "min": 1,
+   "max": 16,
+   "default": 4,
+   "display": "int"
+  },
+  {
+   "key": "m2_port",
+   "name": "M2 PORT",
+   "options": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5",
+    "OUT 6",
+    "ALL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m2_pat",
+   "name": "M2 PATTERN",
+   "min": 1,
+   "max": 40,
+   "default": 2,
+   "display": "int"
+  },
+  {
+   "key": "m2_rhy",
+   "name": "M2 RHYTHM",
+   "min": 1,
+   "max": 40,
+   "default": 9,
+   "display": "int"
+  },
+  {
+   "key": "m2_rate",
+   "name": "M2 RATE",
+   "options": [
+    "1/1",
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/8T",
+    "1/16",
+    "1/16T",
+    "1/32"
+   ],
+   "default": 3
+  },
+  {
+   "key": "m2_oct",
+   "name": "M2 OCT",
+   "min": 1,
+   "max": 7,
+   "default": 5,
+   "display": "int"
+  },
+  {
+   "key": "m2_gate",
+   "name": "M2 GATE",
+   "min": 5,
+   "max": 200,
+   "default": 60,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "m2_vel",
+   "name": "M2 VEL",
+   "min": 1,
+   "max": 127,
+   "default": 100,
+   "display": "int"
+  },
+  {
+   "key": "m2_prob",
+   "name": "M2 PROB",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "m2_mode",
+   "name": "M2 MODE",
+   "options": [
+    "RHYTHM",
+    "EUCLID"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m2_steps",
+   "name": "EUCLID STEPS",
+   "min": 1,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "m2_pulses",
+   "name": "EUCLID PULSES",
+   "min": 1,
+   "max": 32,
+   "default": 7,
+   "display": "int"
+  },
+  {
+   "key": "m2_rot",
+   "name": "EUCLID ROTATE",
+   "min": 0,
+   "max": 31,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "m2_follow",
+   "name": "M2 FOLLOW",
+   "options": [
+    "CHORD",
+    "KEY"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m2_dir",
+   "name": "M2 DIRECTION",
+   "options": [
+    "FORWARD",
+    "REVERSE",
+    "PING PONG",
+    "RANDOM"
+   ],
+   "default": 0
+  },
+  {
+   "key": "m2_plen",
+   "name": "PATTERN LEN",
+   "min": 0,
+   "max": 16,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "m2_trans",
+   "name": "M2 TRANSPOSE",
+   "min": -12,
+   "max": 12,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "m2_mut",
+   "name": "M2 MUTATE",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "cs_on",
+   "name": "CHORD SEQ",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "cs_slot",
+   "name": "SEQ SLOT",
+   "min": 1,
+   "max": 8,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "cs_len",
+   "name": "SEQ LENGTH",
+   "min": 1,
+   "max": 16,
+   "default": 4,
+   "display": "int"
+  },
+  {
+   "key": "cs_step",
+   "name": "STEP",
+   "min": 1,
+   "max": 16,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "cs_deg",
+   "name": "STEP DEGREE",
+   "min": 1,
+   "max": 7,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "cs_type",
+   "name": "STEP TYPE",
+   "options": [
+    "TRIAD",
+    "SUS2",
+    "SUS4",
+    "6TH",
+    "7TH",
+    "9TH",
+    "ADD9",
+    "POWER",
+    "OPEN"
+   ],
+   "default": 0
+  },
+  {
+   "key": "cs_bars",
+   "name": "STEP BARS",
+   "min": 1,
+   "max": 8,
+   "default": 2,
+   "display": "int"
+  },
+  {
+   "key": "cs_restart",
+   "name": "RESTART",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "cs_clear",
+   "name": "CLEAR SEQ",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pl_target",
+   "name": "PERLIN TARGET",
+   "options": [
+    "OFF",
+    "MOTIF 1",
+    "MOTIF 2",
+    "BOTH"
+   ],
+   "default": 0
+  },
+  {
+   "key": "pl_x",
+   "name": "PERLIN X",
+   "min": 0,
+   "max": 127,
+   "default": 20,
+   "display": "int"
+  },
+  {
+   "key": "pl_y",
+   "name": "PERLIN Y",
+   "min": 0,
+   "max": 127,
+   "default": 40,
+   "display": "int"
+  },
+  {
+   "key": "pl_zoom",
+   "name": "ZOOM",
+   "min": 0,
+   "max": 127,
+   "default": 50,
+   "display": "int"
+  },
+  {
+   "key": "pl_spc",
+   "name": "SPACING",
+   "min": 0,
+   "max": 127,
+   "default": 30,
+   "display": "int"
+  },
+  {
+   "key": "pl_ruff",
+   "name": "ROUGHNESS",
+   "min": 0,
+   "max": 127,
+   "default": 40,
+   "display": "int"
+  },
+  {
+   "key": "pl_pers",
+   "name": "PERSISTENCE",
+   "min": 0,
+   "max": 127,
+   "default": 60,
+   "display": "int"
+  },
+  {
+   "key": "pl_range",
+   "name": "PERLIN RANGE",
+   "min": 1,
+   "max": 14,
+   "default": 7,
+   "display": "int"
+  },
+  {
+   "key": "lfo1_shape",
+   "name": "LFO 1 SHAPE",
+   "options": [
+    "SINE",
+    "TRIANGLE",
+    "SAW",
+    "SQUARE",
+    "S+HOLD"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo1_rate",
+   "name": "LFO 1 RATE",
+   "options": [
+    "16 BARS",
+    "8 BARS",
+    "4 BARS",
+    "2 BARS",
+    "1 BAR",
+    "1/2",
+    "1/4",
+    "1/8"
+   ],
+   "default": 3
+  },
+  {
+   "key": "lfo2_shape",
+   "name": "LFO 2 SHAPE",
+   "options": [
+    "SINE",
+    "TRIANGLE",
+    "SAW",
+    "SQUARE",
+    "S+HOLD"
+   ],
+   "default": 1
+  },
+  {
+   "key": "lfo2_rate",
+   "name": "LFO 2 RATE",
+   "options": [
+    "16 BARS",
+    "8 BARS",
+    "4 BARS",
+    "2 BARS",
+    "1 BAR",
+    "1/2",
+    "1/4",
+    "1/8"
+   ],
+   "default": 4
+  },
+  {
+   "key": "lfo3_shape",
+   "name": "LFO 3 SHAPE",
+   "options": [
+    "SINE",
+    "TRIANGLE",
+    "SAW",
+    "SQUARE",
+    "S+HOLD"
+   ],
+   "default": 2
+  },
+  {
+   "key": "lfo3_rate",
+   "name": "LFO 3 RATE",
+   "options": [
+    "16 BARS",
+    "8 BARS",
+    "4 BARS",
+    "2 BARS",
+    "1 BAR",
+    "1/2",
+    "1/4",
+    "1/8"
+   ],
+   "default": 5
+  },
+  {
+   "key": "ms1_src",
+   "name": "SLOT 1 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 1
+  },
+  {
+   "key": "ms1_dst",
+   "name": "SLOT 1 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 1
+  },
+  {
+   "key": "ms1_amt",
+   "name": "SLOT 1 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms2_src",
+   "name": "SLOT 2 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 5
+  },
+  {
+   "key": "ms2_dst",
+   "name": "SLOT 2 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 12
+  },
+  {
+   "key": "ms2_amt",
+   "name": "SLOT 2 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 40,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms3_src",
+   "name": "SLOT 3 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms3_dst",
+   "name": "SLOT 3 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms3_amt",
+   "name": "SLOT 3 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms4_src",
+   "name": "SLOT 4 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms4_dst",
+   "name": "SLOT 4 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms4_amt",
+   "name": "SLOT 4 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms5_src",
+   "name": "SLOT 5 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms5_dst",
+   "name": "SLOT 5 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms5_amt",
+   "name": "SLOT 5 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms6_src",
+   "name": "SLOT 6 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms6_dst",
+   "name": "SLOT 6 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms6_amt",
+   "name": "SLOT 6 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms7_src",
+   "name": "SLOT 7 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms7_dst",
+   "name": "SLOT 7 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms7_amt",
+   "name": "SLOT 7 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "ms8_src",
+   "name": "SLOT 8 SOURCE",
+   "options": [
+    "OFF",
+    "LFO 1",
+    "LFO 2",
+    "LFO 3",
+    "PERLIN",
+    "WALK",
+    "DRIFT",
+    "BAR RAMP",
+    "CHORD DICE",
+    "SLOW TRI",
+    "MOD WHEEL"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms8_dst",
+   "name": "SLOT 8 DEST",
+   "options": [
+    "OFF",
+    "M1 VEL",
+    "M2 VEL",
+    "M1 GATE",
+    "M2 GATE",
+    "M1 PROB",
+    "M2 PROB",
+    "M1 OCT",
+    "M2 OCT",
+    "PAD VEL",
+    "PAD SPREAD",
+    "DRONE VEL",
+    "M1 STEP",
+    "M2 STEP"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ms8_amt",
+   "name": "SLOT 8 AMOUNT",
+   "min": -100,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "vcurve",
+   "name": "VELOCITY CURVE",
+   "options": [
+    "LINEAR",
+    "SOFT",
+    "HARD"
+   ],
+   "default": 0
+  },
+  {
+   "key": "quant",
+   "name": "QUANTIZE",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  },
+  {
+   "key": "inv_dir",
+   "name": "INVERT",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "vel_scale",
+   "name": "VELOCITY SCALE",
+   "min": 10,
+   "max": 200,
+   "default": 100,
+   "display": "int",
+   "unit": "%",
+   "nudge_pct": 2
+  },
+  {
+   "key": "cc_on",
+   "name": "CC CONTROL",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  },
+  {
+   "key": "pe_slot",
+   "name": "PATTERN SLOT",
+   "min": 1,
+   "max": 40,
+   "default": 21,
+   "display": "int"
+  },
+  {
+   "key": "pe_step",
+   "name": "PATTERN STEP",
+   "min": 1,
+   "max": 16,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "pe_val",
+   "name": "STEP VALUE",
+   "min": 0,
+   "max": 40,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "pe_len",
+   "name": "PATTERN LENGTH",
+   "min": 1,
+   "max": 16,
+   "default": 8,
+   "display": "int"
+  },
+  {
+   "key": "pe_dst",
+   "name": "COPY TO USER",
+   "min": 21,
+   "max": 40,
+   "default": 21,
+   "display": "int"
+  },
+  {
+   "key": "pe_copy",
+   "name": "COPY PATTERN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pe_clear",
+   "name": "CLEAR PATTERN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pe_prev",
+   "name": "STEP LEFT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pe_next",
+   "name": "STEP RIGHT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pe_use1",
+   "name": "PATTERN TO MOTIF 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "pe_use2",
+   "name": "PATTERN TO MOTIF 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "re_slot",
+   "name": "RHYTHM SLOT",
+   "min": 1,
+   "max": 40,
+   "default": 21,
+   "display": "int"
+  },
+  {
+   "key": "re_step",
+   "name": "RHYTHM STEP",
+   "min": 1,
+   "max": 32,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "re_val",
+   "name": "STEP LEVEL",
+   "min": 0,
+   "max": 16,
+   "default": 0,
+   "display": "int"
+  },
+  {
+   "key": "re_len",
+   "name": "RHYTHM LENGTH",
+   "min": 1,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "re_dst",
+   "name": "COPY TO USER",
+   "min": 21,
+   "max": 40,
+   "default": 21,
+   "display": "int"
+  },
+  {
+   "key": "re_copy",
+   "name": "COPY RHYTHM",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "re_clear",
+   "name": "CLEAR RHYTHM",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "re_prev",
+   "name": "STEP LEFT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "re_next",
+   "name": "STEP RIGHT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "re_use1",
+   "name": "RHYTHM TO MOTIF 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "re_use2",
+   "name": "RHYTHM TO MOTIF 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap1",
+   "name": "STEP TILE 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap2",
+   "name": "STEP TILE 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap3",
+   "name": "STEP TILE 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap4",
+   "name": "STEP TILE 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap5",
+   "name": "STEP TILE 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap6",
+   "name": "STEP TILE 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap7",
+   "name": "STEP TILE 7",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap8",
+   "name": "STEP TILE 8",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap9",
+   "name": "STEP TILE 9",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap10",
+   "name": "STEP TILE 10",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap11",
+   "name": "STEP TILE 11",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap12",
+   "name": "STEP TILE 12",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap13",
+   "name": "STEP TILE 13",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap14",
+   "name": "STEP TILE 14",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap15",
+   "name": "STEP TILE 15",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap16",
+   "name": "STEP TILE 16",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap17",
+   "name": "STEP TILE 17",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap18",
+   "name": "STEP TILE 18",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap19",
+   "name": "STEP TILE 19",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap20",
+   "name": "STEP TILE 20",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap21",
+   "name": "STEP TILE 21",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap22",
+   "name": "STEP TILE 22",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap23",
+   "name": "STEP TILE 23",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap24",
+   "name": "STEP TILE 24",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap25",
+   "name": "STEP TILE 25",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap26",
+   "name": "STEP TILE 26",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap27",
+   "name": "STEP TILE 27",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap28",
+   "name": "STEP TILE 28",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap29",
+   "name": "STEP TILE 29",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap30",
+   "name": "STEP TILE 30",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap31",
+   "name": "STEP TILE 31",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "st_tap32",
+   "name": "STEP TILE 32",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true,
+   "type": "trigger"
+  },
+  {
+   "key": "tx_m1pat",
+   "name": "M1PAT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_m1rhy",
+   "name": "M1RHY",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_m2pat",
+   "name": "M2PAT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_m2rhy",
+   "name": "M2RHY",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_csname",
+   "name": "CSNAME",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_clk",
+   "name": "CLK",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_pe_name",
+   "name": "PE_NAME",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_re_name",
+   "name": "RE_NAME",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_used",
+   "name": "USED",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_chords",
+   "name": "OV_CHORDS",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_pad",
+   "name": "OV_PAD",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_drone",
+   "name": "OV_DRONE",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_m1",
+   "name": "OV_M1",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_m1x",
+   "name": "OV_M1X",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_m2",
+   "name": "OV_M2",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_m2x",
+   "name": "OV_M2X",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_cseq",
+   "name": "OV_CSEQ",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_perlin",
+   "name": "OV_PERLIN",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_mod",
+   "name": "OV_MOD",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_clock",
+   "name": "OV_CLOCK",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_set",
+   "name": "OV_SET",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_pat",
+   "name": "OV_PAT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ov_rhy",
+   "name": "OV_RHY",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st1",
+   "name": "ST1",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st2",
+   "name": "ST2",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st3",
+   "name": "ST3",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st4",
+   "name": "ST4",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st5",
+   "name": "ST5",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st6",
+   "name": "ST6",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st7",
+   "name": "ST7",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st8",
+   "name": "ST8",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st9",
+   "name": "ST9",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st10",
+   "name": "ST10",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st11",
+   "name": "ST11",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st12",
+   "name": "ST12",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st13",
+   "name": "ST13",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st14",
+   "name": "ST14",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st15",
+   "name": "ST15",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st16",
+   "name": "ST16",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st17",
+   "name": "ST17",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st18",
+   "name": "ST18",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st19",
+   "name": "ST19",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st20",
+   "name": "ST20",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st21",
+   "name": "ST21",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st22",
+   "name": "ST22",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st23",
+   "name": "ST23",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st24",
+   "name": "ST24",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st25",
+   "name": "ST25",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st26",
+   "name": "ST26",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st27",
+   "name": "ST27",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st28",
+   "name": "ST28",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st29",
+   "name": "ST29",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st30",
+   "name": "ST30",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st31",
+   "name": "ST31",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_st32",
+   "name": "ST32",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "d_deg",
+   "name": "NOW DEGREE",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII"
+   ],
+   "default": 0
+  },
+  {
+   "key": "d_type",
+   "name": "NOW CHORD",
+   "options": [
+    "TRIAD",
+    "SUS2",
+    "SUS4",
+    "6TH",
+    "7TH",
+    "9TH",
+    "ADD9",
+    "POWER",
+    "OPEN"
+   ],
+   "default": 0
+  },
+  {
+   "key": "d_play",
+   "name": "NOW PLAYING",
+   "options": [
+    "STOP",
+    "PLAY"
+   ],
+   "default": 0
+  },
+  {
+   "key": "d_src",
+   "name": "NOW CLOCK",
+   "options": [
+    "KNOB",
+    "FORCE"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ph",
+   "name": "PLAYHEAD",
+   "options": [
+    "-",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32"
+   ],
+   "default": 0
+  },
+  {
+   "key": "cur",
+   "name": "SELECTED STEP",
+   "options": [
+    "-",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mv1",
+   "name": "SLOT 1 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv2",
+   "name": "SLOT 2 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv3",
+   "name": "SLOT 3 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv4",
+   "name": "SLOT 4 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv5",
+   "name": "SLOT 5 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv6",
+   "name": "SLOT 6 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv7",
+   "name": "SLOT 7 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "mv8",
+   "name": "SLOT 8 NOW",
+   "min": 0,
+   "max": 32,
+   "default": 16,
+   "display": "int"
+  },
+  {
+   "key": "ql1",
+   "name": "Q-LINK 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql2",
+   "name": "Q-LINK 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql3",
+   "name": "Q-LINK 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql4",
+   "name": "Q-LINK 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql5",
+   "name": "Q-LINK 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql6",
+   "name": "Q-LINK 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql7",
+   "name": "Q-LINK 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql8",
+   "name": "Q-LINK 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql9",
+   "name": "Q-LINK 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql10",
+   "name": "Q-LINK 10",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql11",
+   "name": "Q-LINK 11",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql12",
+   "name": "Q-LINK 12",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql13",
+   "name": "Q-LINK 13",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql14",
+   "name": "Q-LINK 14",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql15",
+   "name": "Q-LINK 15",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "ql16",
+   "name": "Q-LINK 16",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  }
+ ]
+}

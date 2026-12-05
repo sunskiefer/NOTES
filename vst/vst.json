@@ -1,0 +1,35 @@
+{
+ "name": "NOTES",
+ "vendor": "L'Cronx",
+ "uid": "NtEs",
+ "version": 1002,
+ "so": "notes.so",
+ "targets": [
+  "armv7"
+ ],
+ "params": "params.json",
+ "layout": "../skin/layout.conf",
+ "art": "html",
+ "presets": "presets.json",
+ "defines": {
+  "HAS_SONG_POS": 1,
+  "HAS_DISPLAY_REV": 1,
+  "DISPLAY_REV_NO_UPDATE": 1,
+  "PARAM_TEXT_MAX": 64
+ },
+ "build": {
+  "root": "..",
+  "sources": [
+   "src/engine.c"
+  ],
+  "cflags": [
+   "-Isrc"
+  ],
+  "libs": [
+   "-lm",
+   "-ldl"
+  ]
+ },
+ "cc": false,
+ "nrpn": false
+}
