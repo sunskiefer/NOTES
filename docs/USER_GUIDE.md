@@ -21,3 +21,36 @@
 **Playing.** Follows the host transport; with PLAY on and the host stopped it runs on its own clock at TEMPO. QUANTIZE makes keyboard and CC chord changes wait for the next beat.
 
 **CC control (any channel, CC ON in SETTINGS).** 18-25 channel and port per part, 26 degree, 27 chord type, 28-34 pad and drone, 35-50 motifs, 56-57 keyboard, 59-69 humanize, clock out, velocity, 72 tempo, 73 key, 74 mode, 85-88 part on/off, 89 chord sequence, 90 play, 91-92 motif gate, 102-107 Perlin.
+
+## Screenshots of every page
+
+![Overview](images/page_00_ov.png)
+
+![Chords](images/page_01_chords.png)
+
+![Pad](images/page_02_pad.png)
+
+![Drone](images/page_03_drone.png)
+
+![Motif 1](images/page_04_m1.png)
+
+![Motif 1 more](images/page_05_m1x.png)
+
+![Motif 2](images/page_06_m2.png)
+
+![Motif 2 more](images/page_07_m2x.png)
+
+![Chord sequencer](images/page_08_cseq.png)
+
+![Perlin and LFO](images/page_09_perlin.png)
+
+![Mod matrix](images/page_10_mod.png)
+
+![Clock and out](images/page_11_clock.png)
+
+![Settings](images/page_12_set.png)
+
+![Patterns](images/page_13_pat.png)
+
+![Rhythms](images/page_14_rhy.png)
+

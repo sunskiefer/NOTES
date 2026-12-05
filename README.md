@@ -15,6 +15,19 @@ For the Akai Force and MPC OS (VST2, ARMv7), by L'Cronx. It makes no sound itsel
 - Clock out on its own port for a CV/Gate track, CC control, 160 factory presets; your own presets use MPC's normal preset saving (no slot limit).
 - An overview of tiles opens each page; the Q-Links follow the open page.
 
+## Pages
+
+All 15 pages of the plugin as they look on the Force (rendered from the skin with a factory preset):
+
+![All 15 pages](docs/images/all_pages.png)
+
+| | | |
+|---|---|---|
+| ![Overview](docs/images/page_00_ov.png) | ![Chords](docs/images/page_01_chords.png) | ![Motif 1](docs/images/page_04_m1.png) |
+| ![Mod matrix](docs/images/page_10_mod.png) | ![Patterns](docs/images/page_13_pat.png) | ![Rhythms](docs/images/page_14_rhy.png) |
+
+The images are made by `tools/render_pages.py`.
+
 ## MIDI output
 MPC OS ignores MIDI that a plugin sends out, so NOTES opens its own MIDI ports: **OUT 1** to **OUT 6** and **CLOCK CV**. In MPC, open Preferences > MIDI,
 enable **Track** on the ports you use, then choose them as the input of the tracks you want to play. See the [user guide](docs/USER_GUIDE.md).
